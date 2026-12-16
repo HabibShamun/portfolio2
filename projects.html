@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects · Habib Salehin Shamun</title>
+<meta name="claude:search" content="Projects page of a computer science student and full-stack web developer. Lists a Flutter study app with an AI review scheduler, web applications built with React, Next.js, Express and MongoDB, and an undergraduate compiler project in C++, each with its stack and links to code and live demos. Editorial layout with margin labels and a dark green accent.">
+<meta name="description" content="Md. Habib Salehin Shamun, undergraduate computer science student at Leading University, Sylhet. Research in deep learning for medical imaging; full-stack web development.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=3">
+</head>
+<body>
+
+<header class="top"><div class="wrap">
+  <a class="home" href="index.html">Habib Salehin Shamun</a>
+  <ul class="nav">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="research.html">Research</a></li>
+    <li><a href="projects.html" aria-current="page">Projects</a></li>
+    <li><a href="about.html">About</a></li>
+  </ul>
+</div></header>
+
+<main class="wrap">
+  <section class="row title">
+    <div class="wide">
+      <h1>Projects</h1>
+      <p class="lede">Software I've designed and built, from the interface to the database.</p>
+    </div>
+  </section>
+
+  <section class="row sec">
+    <div class="label">Applications</div>
+    <div class="body">
+      <article class="entry" id="memoryai">
+        <h3>MemoryAI</h3>
+        <p>A study assistant that turns uploaded notes (PDF or text) into flashcards and quizzes, then schedules when to review them. Cards are generated with LLaMA 3.1 8B through Groq. The review scheduler combines the SM-2 spaced-repetition algorithm, the Ebbinghaus forgetting curve and a gradient-boosting classifier that predicts how likely a learner is to forget each card, based on recall quality, response time and hints used. Learning and retention percentages are tracked for each document.</p>
+        <p class="stack">Flutter · Node.js · Express · Python · FastAPI · Supabase (PostgreSQL) · Firebase · Groq</p>
+        <div class="links"><span class="meta" style="margin:0">Private repository · code available on request</span></div>
+      </article>
+      <article class="entry" id="nextcommerce">
+        <h3>NextCommerce</h3>
+        <p>A full-stack e-commerce application with product listings and detail pages, sign-in with email or Google through Firebase, and product management with create, read, update and delete operations.</p>
+        <p class="stack">Next.js · Express · MongoDB · Firebase Auth · Tailwind CSS</p>
+        <div class="links"><a href="https://nextcommerce-jade-eta.vercel.app/">Live site</a><a href="https://github.com/HabibShamun/NextCommerce">Source code</a></div>
+      </article>
+      <article class="entry" id="ecotrack">
+        <h3>EcoTrack</h3>
+        <p>A community platform that helps people build sustainable habits through challenges, tips and events. The client is backed by a separate REST API that handles users, challenge tracking and activity analytics.</p>
+        <p class="stack">React · Express · MongoDB · Tailwind CSS</p>
+        <div class="links"><a href="https://sage-muffin-6fb2f1.netlify.app/">Live site</a><a href="https://github.com/HabibShamun/A10-Client">Client code</a><a href="https://ecotrack-server-six.vercel.app/">API</a></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="row sec">
+    <div class="label">Undergraduate project</div>
+    <div class="body">
+      <article class="entry" id="compiler">
+        <h3>Bangla Compiler Front-End</h3>
+        <p>A compiler front-end for a small language with Bangla keywords, covering lexical analysis, parsing into an abstract syntax tree, semantic analysis and pretty-printing.</p>
+        <p class="stack">C++</p>
+        <div class="links"><a href="https://github.com/HabibShamun/Compiler">Source code</a></div>
+      </article>
+    </div>
+  </section>
+</main>
+
+<footer class="foot"><div class="wrap row">
+  <div class="who">Get in touch</div>
+  <div class="ways">
+    <a href="mailto:habibsalehinshamun@gmail.com">habibsalehinshamun@gmail.com</a>
+    <a href="https://github.com/HabibShamun">GitHub</a>
+    <a href="https://www.linkedin.com/in/habibsalehinshamun/">LinkedIn</a>
+    <a href="https://drive.google.com/uc?export=download&amp;id=1sal3y-mR4W-IE5aIaZg89TcRCt7zHasl">Résumé (PDF)</a>
+  </div>
+  <small>© 2026 Md. Habib Salehin Shamun</small>
+</div></footer>
+
+</body>
+</html>

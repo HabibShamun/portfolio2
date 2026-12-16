@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Md. Habib Salehin Shamun</title>
+<meta name="claude:search" content="Personal academic homepage of an undergraduate computer science student who researches deep learning for medical images and builds full-stack web software. Shows a short introduction with a portrait, research direction, recent news, and selected paper and projects. Quiet editorial design with a serif headline, white page, thin rules and a single dark green accent.">
+<meta name="description" content="Md. Habib Salehin Shamun, undergraduate computer science student at Leading University, Sylhet. Research in deep learning for medical imaging; full-stack web development.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=3">
+<style>
+.intro{padding-block:clamp(48px,9vw,120px) clamp(36px,6vw,72px);align-items:end}
+.intro .text{grid-column:1/9}
+.intro h1{font-size:clamp(40px,6.4vw,72px);line-height:1.02}
+.intro .lede{font-size:clamp(18px,2vw,21px);margin-top:24px;max-width:33em}
+.intro .lede span{color:var(--mute)}
+.portrait{grid-column:10/13;margin:0}
+.portrait .frame{aspect-ratio:4/5;background:var(--tint);border-radius:4px;overflow:hidden;display:grid;place-items:center;color:var(--mute);font-size:14px}
+.portrait img{width:100%;height:100%;object-fit:cover}
+.portrait .frame:has(img) span{display:none}
+.sel .entry .kind{font-size:13.5px;color:var(--mute);margin:0 0 4px}
+@media (max-width:860px){
+  .intro{row-gap:28px}
+  .intro .text{grid-column:1/-1;order:2}
+  .portrait{grid-column:1/6;order:1}
+}
+@media (max-width:560px){.portrait{grid-column:1/8}}
+</style>
+</head>
+<body>
+
+<header class="top"><div class="wrap">
+  <a class="home" href="index.html">Habib Salehin Shamun</a>
+  <ul class="nav">
+    <li><a href="index.html" aria-current="page">Home</a></li>
+    <li><a href="research.html">Research</a></li>
+    <li><a href="projects.html">Projects</a></li>
+    <li><a href="about.html">About</a></li>
+  </ul>
+</div></header>
+
+<main class="wrap">
+  <section class="row intro">
+    <div class="text">
+      <h1>Md. Habib Salehin Shamun</h1>
+      <p class="lede">Undergraduate computer science student at Leading University, Sylhet. <span>I study deep learning for medical images, with an interest in models that are small enough to deploy and evaluated carefully enough to trust. I also build full-stack web software.</span></p>
+    </div>
+    <figure class="portrait">
+      <div class="frame"><img src="photo.jpg" alt="Portrait of Md. Habib Salehin Shamun" onerror="this.remove()"><span>Photo</span></div>
+    </figure>
+  </section>
+
+  <section class="row sec">
+    <div class="label">Research direction</div>
+    <div class="body">
+      <p>My current work is on medical image classification under realistic constraints: compact architectures instead of large pretrained backbones, data splits audited for leakage, and testing on external datasets the model has never seen. I'm interested in what it takes for a model's reported accuracy to hold up outside the dataset it was trained on.</p>
+      <p><a href="research.html">Research and publications</a></p>
+    </div>
+  </section>
+
+  <section class="row sec">
+    <div class="label">News</div>
+    <div class="body">
+      <ul class="news">
+        <li><time datetime="2026-12">Dec 2026</time><span>Presenting <em>BTLite-Net</em> at ICCIT 2026, Cox's Bazar.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="row sec sel">
+    <div class="label">Selected work</div>
+    <div class="body">
+      <article class="entry">
+        <p class="kind">Paper</p>
+        <h3><a href="research.html">BTLite-Net: A Compact Attention-Enhanced CNN for Leakage-Aware Brain Tumor MRI Classification</a></h3>
+        <p class="meta"><em>ICCIT 2026</em> · with A. R. Chowdhury, M. M. A. Dishan, M. C. Mahdi</p>
+        <span class="status">Accepted, to appear</span>
+      </article>
+      <article class="entry">
+        <p class="kind">Engineering</p>
+        <h3><a href="projects.html#memoryai">MemoryAI</a></h3>
+        <p class="meta">Study assistant that generates flashcards from notes and schedules reviews with a hybrid spaced-repetition model. Flutter, Node.js, FastAPI.</p>
+      </article>
+      <article class="entry">
+        <p class="kind">Engineering</p>
+        <h3><a href="projects.html#nextcommerce">NextCommerce</a></h3>
+        <p class="meta">Full-stack e-commerce application. Next.js, Express, MongoDB.</p>
+      </article>
+      <p style="margin-top:14px"><a href="projects.html">All projects</a></p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot"><div class="wrap row">
+  <div class="who">Get in touch</div>
+  <div class="ways">
+    <a href="mailto:habibsalehinshamun@gmail.com">habibsalehinshamun@gmail.com</a>
+    <a href="https://github.com/HabibShamun">GitHub</a>
+    <a href="https://www.linkedin.com/in/habibsalehinshamun/">LinkedIn</a>
+    <a href="https://drive.google.com/uc?export=download&amp;id=1sal3y-mR4W-IE5aIaZg89TcRCt7zHasl">Résumé (PDF)</a>
+  </div>
+  <small>© 2026 Md. Habib Salehin Shamun</small>
+</div></footer>
+
+</body>
+</html>
